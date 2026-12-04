@@ -1,55 +1,53 @@
-![linkedin_capa_ideyas](https://github.com/ideyasit/.github/assets/45001308/032f39df-7c9c-404e-a224-f546381ba966)
+[![ideyas.it — Inovação com propósito](https://raw.githubusercontent.com/ideyasit/.github/5abf0d86999ec814ec4b237c8adf61ded711598b/profile/capa-ideyas.png)](https://ideyas.it/)
 
-Vamos juntos construir negócios globais!⚓🌍 <br/>
+# Ei, sou João! ⚓🌍
 
-Founder ideyas.it, construindo a ideyas e-lineup: produto SaaS B2B/H2H, AI-First, Human-centered e Human-led para operações industriais, logísticas e portuárias. Que evolui para uma camada AI-First de previsibilidade, inteligência operacional e apoio à tomada de decisão. <br/>
+**Founder & CPTO — Chief Product & Technology Officer na [ideyas.it](https://ideyas.it/)**
 
-Empreendedor com +20 anos na indústria de software, atuando em liderança de produtos, pessoas e desenvolvimento de negócios. Movido por visão estratégica, tecnologia, design, digital e inovação com propósito. <br/>
-<br/>
-Acredito que o empreendedorismo é uma força para resolver problemas, transformar cenários e criar novas soluções. E que a verdadeira inovação nasce quando arte e tecnologia caminham juntas. <br/>
+Empreendedor com mais de 20 anos na indústria de software, atuando em liderança de produtos, tecnologia, pessoas e desenvolvimento de negócios. Minha trajetória conecta estratégia, design e engenharia, com a curiosidade de quem gosta de aprender e construir.
 
-Minha atuação conecta Product Leadership, Business Development, Design Thinking, Lean UX, Agile, tecnologia, software, startups, produtos digitais, marketing, growth e cultura data driven. <br/>
+Acredito no empreendedorismo como força de transformação. A conexão entre arte e tecnologia faz parte da maneira como penso, trabalho e desenvolvo produtos.
 
-<br/>
-:email: { joaodorneles@ideyas.it }
-<div>
-<a href="https://www.linkedin.com/in/joaodornelesbueno" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
-</div>
-<br/>
+## O que estou construindo
 
-:: Foco + impacto de causa:  <br/>
-• Cultura & Pessoas <br/>
-• Produto & Estratégia <br/>
-• Empresas & Portos <br/>
-• Valor & Crescimento <br/>
-• Aprender todos os dias <br/>
-• Melhorar a vida do outro <br/>
-• Deixar um legado! <br/>
+Desde 2015, construo a **[ideyas.it](https://github.com/ideyasit)**, uma plataforma de negócios, tecnologia e inovação que integra Technology, Digital, Design e Innovation.
 
-Formação:
-- MBA em Governança de TI  <br/>
-- Pós-graduação em Consultoria & Implantação de Sistemas  <br/>
-- Pós-graduação em Gestão Empresarial — Finanças <br/>
-- Graduação em Sistemas de Informação <br/>
-<br/>
-Minha jornada é movida pela curiosidade, pelo pensamento design e pela construção de soluções que unem a sensibilidade da arte + tecnologia. Inovação só faz sentido quando gera valor real e humano!
-<br/>
+Minha atuação hoje está especialmente voltada à evolução da **ideyas e-lineup**, nosso produto SaaS B2B/H2H, **AI-First, Human-centered & Human-led**, para operações industriais, logísticas e portuárias.
 
-Constância por fora, arte na alma! 牡牛座 🜃 <br/>
+Em paralelo, desenvolvemos a **ideyas Platform**, a fundação compartilhada de produto e tecnologia que emerge da experiência com a operação real. Estamos ampliando as capacidades de dados, contexto e inteligência operacional para apoiar as pessoas no planejamento e na tomada de decisão.
 
-![Snake animation](https://github.com/joaodornelesbueno/joaodornelesbueno/blob/output/github-contribution-grid-snake.svg)
+**Previsibilidade para decidir. Inteligência para evoluir.**
 
-<!--
-**joaodornelesbueno/joaodornelesbueno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Produto, tecnologia e inovação
 
-Here are some ideas to get you started:
+Meu trabalho envolve Product Leadership, Business Development, Strategic & Product Design, arquitetura de software, engenharia, dados e inteligência artificial aplicada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de compreender o contexto das pessoas e dos negócios antes de desenhar uma solução. Valorizo software confiável, experiências bem resolvidas, aprendizado contínuo e decisões sustentadas por evidências.
+
+Design também é engenharia.
+
+## Foco + impacto de causa
+
+- Cultura & Pessoas
+- Produto & Estratégia
+- Empresas & Portos
+- Valor & Crescimento
+
+Aprender todos os dias, melhorar a vida do outro e deixar um legado.
+
+## Formação
+
+- MBA em Governança de TI
+- Pós-graduação em Consultoria & Implantação de Sistemas
+- Pós-graduação em Gestão Empresarial — Finanças
+- Graduação em Sistemas de Informação
+
+---
+
+**Inovação com propósito!**
+
+[ideyas.it](https://ideyas.it/) · [LinkedIn](https://www.linkedin.com/in/joaodornelesbueno/) · [X](https://x.com/joaodorneles) · [Instagram](https://www.instagram.com/joaodornelesbueno/) · [E-mail](mailto:joaodorneles@ideyas.it)
+
+Vamos juntos construir negócios globais! ⚓🌍
+
+*Constância por fora, arte na alma!*
